@@ -1,5 +1,5 @@
 // ---- Settings you might want to change ----
-const CONTACT_EMAIL = 'hello@example.com'; // TODO: replace with your real email
+const CONTACT_EMAIL = 'natlorenc98@gmail.com';
 
 // ---- Capabilities menu ----
 document.querySelectorAll('[data-menu-toggle]').forEach((btn) => {
