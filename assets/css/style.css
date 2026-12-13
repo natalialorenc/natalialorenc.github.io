@@ -226,7 +226,7 @@ button { font: inherit; color: inherit; }
 .ac-4 strong { display: block; font-size: 26px; font-weight: 600; line-height: 1.05; margin-top: 12px; }
 .ac-4 small { display: block; border-top: 1px dashed var(--teddy); margin-top: 14px; padding-top: 8px; font-family: var(--mono); font-size: 10px; }
 .ac-5 { left: 66%; top: 300px; width: 250px; transform: rotate(5deg); }
-.ac-6 { left: 25%; top: 40px; }
+.ac-6 { left: 24%; top: 310px; }
 .story { display: flex; flex-wrap: wrap; gap: 40px; }
 .story > .label { flex: 0 0 160px; }
 .story p { flex: 1 1 600px; font-size: clamp(24px, 2.7vw, 38px); line-height: 1.22; letter-spacing: -0.015em; font-weight: 500; }
